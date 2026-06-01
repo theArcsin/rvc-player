@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/fonts">
+        <file>SourceSans3-Regular.ttf</file>
+    </qresource>
+</RCC>
