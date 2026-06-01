@@ -4,8 +4,7 @@ Desktop real-time voice conversion using ONNX Runtime and RVC based models. Capt
 
 ![LocalRVC screenshot](NativeUI.png)
 
-
-https://github.com/user-attachments/assets/f4033ad3-db09-4900-b5cb-42ca55547f70
+https://github.com/user-attachments/assets/e0bd4335-a547-4bff-b27a-3a2f7815112f
 
 
 ## Features
